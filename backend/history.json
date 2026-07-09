@@ -1,0 +1,957 @@
+[
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 99.2,
+        "blink_count": 44,
+        "head_pose": "CENTER",
+        "emotion": "fear",
+        "communication_score": 75,
+        "final_score": 79.9,
+        "feedback": [
+            "Reduce excessive blinking"
+        ]
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 99.2,
+        "blink_count": 44,
+        "head_pose": "CENTER",
+        "emotion": "fear",
+        "communication_score": 75,
+        "final_score": 79.9,
+        "feedback": [
+            "Reduce excessive blinking"
+        ]
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 97.9,
+        "blink_count": 7,
+        "head_pose": "CENTER",
+        "emotion": "neutral",
+        "communication_score": 60,
+        "final_score": 81.2,
+        "feedback": [
+            "Improve communication skills and confidence"
+        ]
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 100.0,
+        "blink_count": 1,
+        "head_pose": "LEFT",
+        "emotion": "neutral",
+        "communication_score": 60,
+        "final_score": 82.8,
+        "feedback": [
+            "Improve communication skills and confidence"
+        ],
+        "timestamp": "09-06-2026 18:52:19"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 100.0,
+        "blink_count": 1,
+        "stress_level": "LOW",
+        "deception_risk": 15,
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "emotion": "neutral",
+        "communication_score": 60,
+        "final_score": 82.8,
+        "feedback": [
+            "Improve communication skills and confidence"
+        ],
+        "timestamp": "10-06-2026 13:44:35"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 75.6,
+        "blink_count": 12,
+        "stress_level": "MEDIUM",
+        "deception_risk": 29.0,
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "emotion": "sad",
+        "communication_score": 60,
+        "final_score": 69.7,
+        "feedback": [
+            "Improve communication skills and confidence",
+            "Show more confidence and positive expressions"
+        ],
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "10-06-2026 14:50:08"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 100.0,
+        "blink_count": 0,
+        "stress_level": "LOW",
+        "deception_risk": 0.0,
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "voice_stress": "HIGH",
+        "emotion": "neutral",
+        "communication_score": 60,
+        "final_score": 83.0,
+        "feedback": [
+            "Improve communication skills and confidence"
+        ],
+        "suspicious_indicators": [
+            "Head turned away"
+        ],
+        "timestamp": "10-06-2026 15:12:44"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 100.0,
+        "blink_count": 0,
+        "stress_level": "LOW",
+        "deception_risk": 0.0,
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "voice_stress": "HIGH",
+        "emotion": "neutral",
+        "communication_score": 60,
+        "final_score": 83.0,
+        "feedback": [
+            "Improve communication skills and confidence"
+        ],
+        "emotion_timeline": [],
+        "suspicious_indicators": [
+            "Head turned away"
+        ],
+        "timestamp": "10-06-2026 15:26:52"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 75.6,
+        "blink_count": 9,
+        "stress_level": "LOW",
+        "deception_risk": 29.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "voice_stress": "HIGH",
+        "emotion": "sad",
+        "communication_score": 85,
+        "final_score": 78.9,
+        "feedback": [
+            "Show more confidence and positive expressions"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "sad"
+            },
+            {
+                "time": 900,
+                "emotion": "sad"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "sad"
+            },
+            {
+                "time": 1800,
+                "emotion": "happy"
+            }
+        ],
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "10-06-2026 15:41:50"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 75.6,
+        "blink_count": 9,
+        "stress_level": "LOW",
+        "deception_risk": 29.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "voice_stress": "HIGH",
+        "emotion": "sad",
+        "communication_score": 85,
+        "final_score": 78.9,
+        "feedback": [
+            "Show more confidence and positive expressions"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "sad"
+            },
+            {
+                "time": 900,
+                "emotion": "sad"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "sad"
+            },
+            {
+                "time": 1800,
+                "emotion": "happy"
+            }
+        ],
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "10-06-2026 15:41:53"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 75.6,
+        "blink_count": 9,
+        "stress_level": "LOW",
+        "deception_risk": 29.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "STRONG HIRE",
+        "voice_stress": "HIGH",
+        "emotion": "sad",
+        "communication_score": 95,
+        "final_score": 82.4,
+        "feedback": [
+            "Show more confidence and positive expressions"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "sad"
+            },
+            {
+                "time": 900,
+                "emotion": "sad"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "sad"
+            },
+            {
+                "time": 1800,
+                "emotion": "happy"
+            }
+        ],
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "11-06-2026 10:40:04"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 75.6,
+        "blink_count": 9,
+        "stress_level": "LOW",
+        "deception_risk": 29.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "STRONG HIRE",
+        "voice_stress": "HIGH",
+        "emotion": "sad",
+        "communication_score": 95,
+        "final_score": 82.4,
+        "feedback": [
+            "Show more confidence and positive expressions"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "sad"
+            },
+            {
+                "time": 900,
+                "emotion": "sad"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "sad"
+            },
+            {
+                "time": 1800,
+                "emotion": "happy"
+            }
+        ],
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "11-06-2026 13:00:09"
+    },
+    {
+        "candidate_name": "Anu",
+        "eye_contact": 73.3,
+        "blink_count": 1,
+        "stress_level": "MEDIUM",
+        "deception_risk": 33.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "CENTER",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "MEDIUM"
+        },
+        "hiring_recommendation": "HIRE WITH CAUTION",
+        "voice_stress": "HIGH",
+        "emotion": "fear",
+        "communication_score": 85,
+        "final_score": 79.3,
+        "feedback": [
+            "Try to appear more relaxed and confident"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "fear"
+            },
+            {
+                "time": 600,
+                "emotion": "neutral"
+            },
+            {
+                "time": 900,
+                "emotion": "fear"
+            }
+        ],
+        "suspicious_indicators": [
+            "Fear emotion detected"
+        ],
+        "timestamp": "11-06-2026 13:20:14"
+    },
+    {
+        "candidate_name": "Dharunika",
+        "eye_contact": 100.0,
+        "blink_count": 4,
+        "stress_level": "LOW",
+        "deception_risk": 0.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "CENTER",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "STRONG HIRE",
+        "voice_stress": "HIGH",
+        "emotion": "neutral",
+        "communication_score": 95,
+        "final_score": 94.7,
+        "feedback": [
+            "Excellent interview performance"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "neutral"
+            },
+            {
+                "time": 600,
+                "emotion": "neutral"
+            },
+            {
+                "time": 900,
+                "emotion": "neutral"
+            },
+            {
+                "time": 1200,
+                "emotion": "neutral"
+            },
+            {
+                "time": 1500,
+                "emotion": "neutral"
+            },
+            {
+                "time": 1800,
+                "emotion": "neutral"
+            },
+            {
+                "time": 2100,
+                "emotion": "neutral"
+            },
+            {
+                "time": 2400,
+                "emotion": "neutral"
+            },
+            {
+                "time": 2700,
+                "emotion": "surprise"
+            },
+            {
+                "time": 3000,
+                "emotion": "neutral"
+            },
+            {
+                "time": 3300,
+                "emotion": "neutral"
+            },
+            {
+                "time": 3600,
+                "emotion": "neutral"
+            },
+            {
+                "time": 3900,
+                "emotion": "neutral"
+            },
+            {
+                "time": 4200,
+                "emotion": "happy"
+            }
+        ],
+        "suspicious_indicators": [],
+        "timestamp": "11-06-2026 18:00:47"
+    },
+    {
+        "candidate_name": "Tara",
+        "eye_contact": 75.6,
+        "blink_count": 9,
+        "stress_level": "LOW",
+        "deception_risk": 29.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "STRONG HIRE",
+        "voice_stress": "HIGH",
+        "emotion": "sad",
+        "communication_score": 95,
+        "final_score": 82.4,
+        "feedback": [
+            "Show more confidence and positive expressions"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "sad"
+            },
+            {
+                "time": 900,
+                "emotion": "sad"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "sad"
+            },
+            {
+                "time": 1800,
+                "emotion": "happy"
+            }
+        ],
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "11-06-2026 22:13:46"
+    },
+    {
+        "candidate_name": "Neha",
+        "eye_contact": 100.0,
+        "blink_count": 0,
+        "stress_level": "LOW",
+        "deception_risk": 0.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "HIRE WITH CAUTION",
+        "voice_stress": "HIGH",
+        "emotion": "neutral",
+        "communication_score": 50,
+        "final_score": 79.5,
+        "feedback": [
+            "Improve communication skills and confidence"
+        ],
+        "emotion_timeline": [],
+        "transcript": " You like it? You like it? I don't know.",
+        "ai_feedback": "```json\n{\n    \"confidence_score\": 5,\n    \"technical_depth\": 0,\n    \"grammar_score\": 20,\n    \"communication_score\": 5,\n    \"strengths\": [],\n    \"weaknesses\": [\n        \"Extreme lack of confidence and self-assurance.\",\n        \"Inability to provide a clear or coherent answer.\",\n        \"Evasive and non-substantive communication.\",\n        \"Unprofessional by turning the question back to the interviewer.\",\n        \"Indicates a complete lack of preparation or understanding of interview etiquette.\",\n        \"Poor articulation and verbal skills for a professional setting.\"\n    ],\n    \"recommendation\": \"This candidate requires extensive coaching on interview skills, including confidence building, professional communication, and structuring answers. They need to understand the purpose of an interview and practice articulating their thoughts clearly, even when uncertain. Focus on preparation for common questions and developing self-assurance.\"\n}\n```",
+        "suspicious_indicators": [
+            "Head turned away"
+        ],
+        "timestamp": "14-06-2026 18:34:27"
+    },
+    {
+        "candidate_name": "Kanishka",
+        "eye_contact": 75.6,
+        "blink_count": 9,
+        "stress_level": "LOW",
+        "deception_risk": 29.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "STRONG HIRE",
+        "voice_stress": "HIGH",
+        "emotion": "sad",
+        "communication_score": 95,
+        "final_score": 82.4,
+        "feedback": [
+            "Show more confidence and positive expressions"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "sad"
+            },
+            {
+                "time": 900,
+                "emotion": "sad"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "sad"
+            },
+            {
+                "time": 1800,
+                "emotion": "happy"
+            }
+        ],
+        "transcript": " Hi, I'm Dharmika, so the time is 10-15 June 5th, 20-26. So today's condition of pantheries, there's no metro today and there are many shops over there, I put it over there, Ganga Hospital, PSG College, Isha and yeah, that's a word today. I'm recording this video to see an upcoming guess. After 10 years I will be watching this. I'm so sleepy before 1 hour itself I'm going to sleep, but I still motivated to get a job higher package. That's my only goal. I need to achieve it so I'm working hard. If you work hard, you can get a success. After competing that 3 problems, I'm going to sleep. Hope this will help me to crack my interviews. After studying 3 questions, I'm going to sleep. That's all I'm with today. Bye, I'm just going to update this video. Bye. Looks nice sitting.",
+        "ai_feedback": {
+            "confidence_score": 1,
+            "technical_depth": 0,
+            "grammar_score": 2,
+            "communication_score": 1,
+            "strengths": [
+                "Explicitly states motivation to secure a job with a higher package.",
+                "Expresses a belief in hard work leading to success."
+            ],
+            "weaknesses": [
+                "Lack of focus and relevance: The answer contains a significant amount of irrelevant personal information (time, local conditions, personal recording plans, sleepiness) that is inappropriate for a professional interview.",
+                "Poor communication skills: The response is rambling, disjointed, and lacks clarity. It's difficult to understand the main point or how it relates to an interview context.",
+                "Numerous grammatical errors and awkward phrasing: Examples include 'today's condition of pantheries,' 'I put it over there,' 'see an upcoming guess,' and 'before 1 hour itself I'm going to sleep,' which hinder comprehension.",
+                "Lack of professionalism: The tone and content are highly informal and conversational, not suitable for an interview setting.",
+                "No structured answer: There is no clear beginning, middle, or end, nor any attempt to address a specific question (implied or otherwise).",
+                "Absence of technical or professional content: No mention of skills, experience, or problem-solving abilities relevant to a job role."
+            ],
+            "recommendation": "This candidate requires extensive coaching on professional interview techniques, communication clarity, and understanding the purpose of an interview. They need to learn to filter irrelevant information, articulate thoughts concisely and professionally, and structure their answers to directly address potential questions. Focusing on active listening, preparing relevant examples, and practicing formal language will be crucial for any future interview success."
+        },
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "14-06-2026 19:59:06"
+    },
+    {
+        "candidate_name": "Joshitha",
+        "eye_contact": 75.6,
+        "blink_count": 9,
+        "stress_level": "MEDIUM",
+        "deception_risk": 29.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "REJECT",
+        "voice_stress": "HIGH",
+        "emotion": "sad",
+        "communication_score": 0,
+        "final_score": 35.2,
+        "feedback": [
+            "Improve communication skills and confidence",
+            "Show more confidence and positive expressions"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "sad"
+            },
+            {
+                "time": 900,
+                "emotion": "sad"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "sad"
+            },
+            {
+                "time": 1800,
+                "emotion": "happy"
+            }
+        ],
+        "transcript": " Hi, I'm Dharmika, so the time is 10-15 June 5th, 20-26. So today's condition of pantheries, there's no metro today and there are many shops over there, I put it over there, Ganga Hospital, PSG College, Isha and yeah, that's a word today. I'm recording this video to see an upcoming guess. After 10 years I will be watching this. I'm so sleepy before 1 hour itself I'm going to sleep, but I still motivated to get a job higher package. That's my only goal. I need to achieve it so I'm working hard. If you work hard, you can get a success. After competing that 3 problems, I'm going to sleep. Hope this will help me to crack my interviews. After studying 3 questions, I'm going to sleep. That's all I'm with today. Bye, I'm just going to update this video. Bye. Looks nice sitting.",
+        "interview_summary": "Dharmika records a video on June 5th, detailing current local conditions and its intended purpose for future self-reflection.\nDespite significant fatigue, Dharmika is highly motivated to secure a job with a higher package.\nThey are diligently studying before sleep, hoping this hard work will lead to success in future interviews.",
+        "ai_feedback": {
+            "confidence_score": 1,
+            "technical_depth": 0,
+            "grammar_score": 1,
+            "communication_score": 0,
+            "strengths": [
+                "Expressed a personal drive to achieve a 'higher package' and a willingness to 'work hard' (although articulated unprofessionally)."
+            ],
+            "weaknesses": [
+                "The entire response is completely irrelevant to a professional interview question or context.",
+                "Significant lack of professionalism; it sounds like a personal diary entry or a casual stream of consciousness, not an interview answer.",
+                "Numerous grammatical errors, awkward phrasing, and unclear sentence structures make it difficult to understand.",
+                "Disjointed and rambling communication, lacking any clear structure or focus.",
+                "Mentioning personal states like 'sleepiness' is highly inappropriate for an interview.",
+                "The singular focus on a 'higher package' as the 'only goal' can be perceived negatively by an employer, suggesting a lack of interest in the role, company culture, or growth opportunities.",
+                "Demonstrates a fundamental misunderstanding of interview etiquette and the purpose of an interview."
+            ],
+            "recommendation": "Dharmika requires immediate and extensive coaching on fundamental interview skills, professional communication, and understanding the purpose and context of an interview. This includes learning how to structure relevant answers, maintain professionalism, articulate career goals in a comprehensive manner, and understand the difference between a personal thought and a professional response."
+        },
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "18-06-2026 11:08:16"
+    }
+]

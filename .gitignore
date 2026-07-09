@@ -1,0 +1,38 @@
+# Python
+venv/
+venv311/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+ai-dashboard/node_modules/
+
+# React
+build/
+dist/
+
+# Environment
+.env
+*.env
+
+# Uploads
+uploads/
+backend/uploads/
+
+# Media
+*.mp3
+*.wav
+*.mp4
+*.avi
+
+# Reports
+*.pdf
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
