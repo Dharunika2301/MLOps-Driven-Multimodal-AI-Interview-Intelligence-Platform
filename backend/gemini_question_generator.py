@@ -2,8 +2,14 @@ import google.generativeai as genai
 
 # Paste the REAL Gemini API key here
 import os
+from dotenv import load_dotenv
+import google.generativeai as genai
+
+load_dotenv()   # Load .env
 
 API_KEY = os.getenv("GEMINI_API_KEY")
+if API_KEY is None:
+    raise ValueError("GEMINI_API_KEY not found in .env")
 
 genai.configure(api_key=API_KEY)
 print("API KEY =", API_KEY[:10])

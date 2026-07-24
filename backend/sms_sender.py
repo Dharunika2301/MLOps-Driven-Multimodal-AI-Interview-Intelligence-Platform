@@ -10,8 +10,8 @@ auth_token = os.getenv("TWILIO_AUTH_TOKEN")
 TWILIO_NUMBER = "+17315959168"
 
 client = Client(
-    ACCOUNT_SID,
-    AUTH_TOKEN
+    account_sid,
+    auth_token
 )
 
 def send_interview_result(

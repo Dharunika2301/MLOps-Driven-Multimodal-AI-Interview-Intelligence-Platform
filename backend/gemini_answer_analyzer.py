@@ -1,24 +1,22 @@
 import os
-
-import google.generativeai as genai
 import json
+from dotenv import load_dotenv
+import google.generativeai as genai
 
-# ==========================
-# GEMINI API CONFIGURATION
-# ==========================
+# Load .env file
+load_dotenv()
 
-genai.configure(
-    API_KEY = os.getenv("GEMINI_API_KEY")
-)
+# Read API key
+API_KEY = os.getenv("GEMINI_API_KEY")
 
-# ==========================
-# LOAD GEMINI MODEL
-# ==========================
+if not API_KEY:
+    raise ValueError("GEMINI_API_KEY not found in .env file")
 
-model = genai.GenerativeModel(
-    "gemini-2.5-flash"
-)
+# Configure Gemini
+genai.configure(api_key=API_KEY)
 
+# Load Model
+model = genai.GenerativeModel("gemini-2.5-flash")
 # ==========================
 # ANALYZE INTERVIEW ANSWER
 # ==========================

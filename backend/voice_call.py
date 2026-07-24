@@ -1,15 +1,17 @@
-import json
 import os
+import json
+from dotenv import load_dotenv
 from twilio.rest import Client
+
+load_dotenv()
 
 account_sid = os.getenv("TWILIO_ACCOUNT_SID")
 auth_token = os.getenv("TWILIO_AUTH_TOKEN")
 
-client = Client(
-    account_sid,
-    auth_token
-)
+print("SID:", account_sid)
+print("TOKEN:", auth_token)
 
+client = Client(account_sid, auth_token)
 def make_call(phone_number):
 
     with open(

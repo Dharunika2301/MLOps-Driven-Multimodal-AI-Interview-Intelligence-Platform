@@ -1,9 +1,21 @@
 {
     "questions": [
-        "Tell me about yourself.",
-        "Explain one of your major projects.",
-        "What challenges did you face during development?",
-        "Describe your strengths and weaknesses.",
-        "Why should we hire you?"
+        "1.  **Technical Questions**",
+        "*   You mentioned implementing kernel-level packet filtering using `pydivert` in your Aegis project. Can you explain how `pydivert` interacts with the operating system's network stack, and what steps are involved in intercepting and processing a packet at the kernel level?",
+        "*   In the Aegis project, you aimed for \"sub-10ms latency\" for threat broadcast. How did you design your `Socket.IO` implementation to achieve such low latency across multiple clients, especially considering network overhead and potential message queuing?",
+        "*   You've used both relational (MySQL, PostgreSQL) and NoSQL (MongoDB) databases. Describe a scenario where you would strongly advocate for MongoDB over PostgreSQL, and explain the architectural implications of that choice for a full-stack application.",
+        "*   Considering your experience with Django and Express.js, how would you approach securing a REST API from common vulnerabilities like SQL Injection, Cross-Site Scripting (XSS), and Cross-Site Request Forgery (CSRF)?",
+        "*   Walk me through the lifecycle of an HTTP request in a Django application. Where does middleware fit in, and what are some common uses for custom middleware?",
+        "2.  **Project Questions**",
+        "*   For your Aegis firewall, you claim \"90% blocking accuracy based on application (.exe) and domain contexts.\" Can you elaborate on the methodology you used to define \"contexts\" and measure this accuracy? What were the main challenges in achieving and validating this level of precision?",
+        "*   In your E-Commerce Website, you implemented \"ML-based dynamic pricing.\" Can you describe the specific machine learning model you chose, what features were used for training, and how the model's output was integrated to dynamically adjust product prices? What were the biggest hurdles in deploying and maintaining this system?",
+        "*   For your HR & Employee Management System, you implemented role-based access control (RBAC). Describe your design decisions for the RBAC system, including how roles, permissions, and user assignments were modeled in the database, and how access checks were performed efficiently throughout the application.",
+        "3.  **Behavioral Questions**",
+        "*   You achieved National Runner-Up in the SecureNet Hackathon and have a strong LeetCode rating. Can you share an experience from one of these where you faced a significant technical roadblock or disagreement within your team? How did you navigate it, and what was the outcome?",
+        "*   During your Full Stack Developer Internship, you contributed to \"backend development, frontend integration, database design, and API integrations.\" Describe a time when you had to manage conflicting priorities or tight deadlines across these different aspects of development.",
+        "*   Your objective mentions seeking opportunities to \"learn, contribute, and grow.\" Can you give an example of a time you sought out and learned a new technology or skill independently to solve a problem or improve a project, even if it wasn't directly assigned to you?",
+        "4.  **Advanced Questions**",
+        "*   Based on your Aegis project's concept of distributed threat intelligence and low-latency propagation, imagine you need to scale this system to protect a global network of hundreds of thousands of devices. Outline a high-level system design, addressing challenges like data consistency, network partitioning, and maintaining sub-10ms threat propagation across geographically dispersed data centers.",
+        "*   Consider your E-Commerce platform with dynamic pricing and PayPal integration. If this platform suddenly experiences a 100x surge in traffic due to a viral marketing campaign, what are the primary bottlenecks you'd anticipate in your current architecture, and what strategies would you employ to ensure scalability, reliability, and data integrity, particularly for the checkout and payment process?"
     ]
 }

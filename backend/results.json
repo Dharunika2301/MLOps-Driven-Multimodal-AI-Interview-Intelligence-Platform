@@ -1,5 +1,5 @@
 {
-    "candidate_name": "Joshitha",
+    "candidate_name": "Dharunika k T",
     "eye_contact": 75.6,
     "blink_count": 9,
     "stress_level": "MEDIUM",
@@ -40,7 +40,7 @@
     "voice_stress": "HIGH",
     "emotion": "sad",
     "communication_score": 0,
-    "final_score": 35.2,
+    "final_score": 35.0,
     "feedback": [
         "Improve communication skills and confidence",
         "Show more confidence and positive expressions"
@@ -72,29 +72,30 @@
         }
     ],
     "transcript": " Hi, I'm Dharmika, so the time is 10-15 June 5th, 20-26. So today's condition of pantheries, there's no metro today and there are many shops over there, I put it over there, Ganga Hospital, PSG College, Isha and yeah, that's a word today. I'm recording this video to see an upcoming guess. After 10 years I will be watching this. I'm so sleepy before 1 hour itself I'm going to sleep, but I still motivated to get a job higher package. That's my only goal. I need to achieve it so I'm working hard. If you work hard, you can get a success. After competing that 3 problems, I'm going to sleep. Hope this will help me to crack my interviews. After studying 3 questions, I'm going to sleep. That's all I'm with today. Bye, I'm just going to update this video. Bye. Looks nice sitting.",
-    "interview_summary": "Dharmika records a video on June 5th, detailing current local conditions and its intended purpose for future self-reflection.\nDespite significant fatigue, Dharmika is highly motivated to secure a job with a higher package.\nThey are diligently studying before sleep, hoping this hard work will lead to success in future interviews.",
+    "interview_summary": "Dharmika recorded a self-reflection on June 5th, sharing observations on her current environment and a personal update. She articulated a strong motivation to secure a high-package job, intending this video as a future self-check-in after ten years. Despite significant fatigue, she committed to studying before rest, believing hard work is crucial for interview success and achieving her career aspirations.",
     "ai_feedback": {
-        "confidence_score": 1,
+        "confidence_score": 0,
         "technical_depth": 0,
-        "grammar_score": 1,
+        "grammar_score": 0,
         "communication_score": 0,
         "strengths": [
-            "Expressed a personal drive to achieve a 'higher package' and a willingness to 'work hard' (although articulated unprofessionally)."
+            "Expressed a personal goal for career advancement and a higher package.",
+            "Stated a commitment to working hard to achieve goals."
         ],
         "weaknesses": [
-            "The entire response is completely irrelevant to a professional interview question or context.",
-            "Significant lack of professionalism; it sounds like a personal diary entry or a casual stream of consciousness, not an interview answer.",
-            "Numerous grammatical errors, awkward phrasing, and unclear sentence structures make it difficult to understand.",
-            "Disjointed and rambling communication, lacking any clear structure or focus.",
-            "Mentioning personal states like 'sleepiness' is highly inappropriate for an interview.",
-            "The singular focus on a 'higher package' as the 'only goal' can be perceived negatively by an employer, suggesting a lack of interest in the role, company culture, or growth opportunities.",
-            "Demonstrates a fundamental misunderstanding of interview etiquette and the purpose of an interview."
+            "Severe lack of professionalism and interview etiquette.",
+            "Extremely poor communication skills, including lack of clarity, coherence, and conciseness.",
+            "Numerous grammatical errors, awkward phrasing, and disjointed sentence structure.",
+            "Inability to stay on topic or address any potential interview question.",
+            "Sharing irrelevant and unprofessional personal details (sleepiness, local conditions, plans to sleep).",
+            "No demonstration of job-relevant skills, experience, or a structured thought process.",
+            "The response is rambling and appears to be an unedited personal monologue rather than a professional answer."
         ],
-        "recommendation": "Dharmika requires immediate and extensive coaching on fundamental interview skills, professional communication, and understanding the purpose and context of an interview. This includes learning how to structure relevant answers, maintain professionalism, articulate career goals in a comprehensive manner, and understand the difference between a personal thought and a professional response."
+        "recommendation": "This candidate requires immediate and extensive coaching on professional communication, interview etiquette, and understanding the core purpose of an interview. They need to learn how to structure answers, maintain professionalism, focus on relevance, and articulate thoughts clearly and concisely. Intensive practice in mock interviews is essential to develop appropriate responses and presentation."
     },
     "suspicious_indicators": [
         "Sad emotion detected",
         "Head turned away"
     ],
-    "timestamp": "18-06-2026 11:08:16"
+    "timestamp": "24-07-2026 14:22:56"
 }

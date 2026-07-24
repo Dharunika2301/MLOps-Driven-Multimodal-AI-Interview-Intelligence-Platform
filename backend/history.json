@@ -953,5 +953,198 @@
             "Head turned away"
         ],
         "timestamp": "18-06-2026 11:08:16"
+    },
+    {
+        "candidate_name": "Dharunika K T",
+        "eye_contact": 100.0,
+        "blink_count": 7,
+        "stress_level": "LOW",
+        "deception_risk": 0.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "CENTER",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "REJECT",
+        "voice_stress": "HIGH",
+        "emotion": "neutral",
+        "communication_score": 0,
+        "final_score": 47.2,
+        "feedback": [
+            "Improve communication skills and confidence"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "neutral"
+            },
+            {
+                "time": 900,
+                "emotion": "neutral"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "happy"
+            }
+        ],
+        "transcript": " My wife Dharmika, so today we will be talking about the scenario where I have seen a small kid which is 5 months old kid and his mother and her mother. So there's a small kid, the girl she named me Siddhamitha. She's very happy, she's always laughing and she's hearing her voice. If you call her Siddhamitha, she's turning and seeing. So that's the activities of small kids. I admire it and you all will be the same in our childhood. And we need to learn some knowledge and get plays in a high-paying job. So I'm focusing on improving my clean profile for more than a heart. I need to improve all the skills and I need to get plays about 20 lakhs. I need to get short list and my profile. So that's all about it and I need to finish this. I'll improve my communication skills later. I need to be tall, bold and clearly clear of two English in it to speak. Okay, that's my main goal. Thank you, bye.",
+        "interview_summary": "The interviewee began by sharing an observation about a joyful and responsive 5-month-old child. They then detailed personal career aspirations, aiming for a high-paying job (targeting 20 lakhs) through profile and skill enhancement. A key focus for their development is improving communication skills, specifically achieving clear and confident spoken English.",
+        "ai_feedback": {
+            "confidence_score": 1,
+            "technical_depth": 0,
+            "grammar_score": 0,
+            "communication_score": 0,
+            "strengths": [
+                "Expresses clear enthusiasm for personal career aspirations (e.g., 'get plays about 20 lakhs')",
+                "Demonstrates some self-awareness regarding the need to improve communication skills ('I'll improve my communication skills later')"
+            ],
+            "weaknesses": [
+                "Lack of focus and relevance: The answer starts with an irrelevant personal anecdote about a baby and abruptly shifts to career goals without context.",
+                "Poor grammar and syntax: Contains numerous grammatical errors, awkward phrasing, and unclear sentences (e.g., 'the girl she named me Siddhamitha', 'get plays in a high-paying job', 'improving my clean profile for more than a heart', 'clearly clear of two English in it to speak').",
+                "Disjointed structure and flow: The answer is rambling, lacks a coherent structure, and jumps between unrelated topics.",
+                "Informal language and closing: The closing 'Thank you, bye' is highly informal and inappropriate for a professional interview.",
+                "Unclear articulation of goals: While goals are mentioned (20 lakhs, improving profile), the phrasing is unprofessional and difficult to understand.",
+                "Absence of professional context or job-related skills: The answer fails to demonstrate any skills, experiences, or thought processes relevant to a professional role."
+            ],
+            "recommendation": "This candidate requires extensive coaching on interview techniques, including active listening, structuring responses, relevance to the question, and professional communication. Significant work is needed on grammar, vocabulary, and sentence construction. They should practice answering common interview questions concisely, professionally, and by connecting their experiences and aspirations to job-specific requirements."
+        },
+        "suspicious_indicators": [],
+        "timestamp": "10-07-2026 08:50:09"
+    },
+    {
+        "candidate_name": "Dharunika k T",
+        "eye_contact": 75.6,
+        "blink_count": 9,
+        "stress_level": "MEDIUM",
+        "deception_risk": 29.0,
+        "truthfulness_timeline": [
+            {
+                "time": 300,
+                "risk": 10
+            },
+            {
+                "time": 600,
+                "risk": 25
+            },
+            {
+                "time": 900,
+                "risk": 40
+            },
+            {
+                "time": 1200,
+                "risk": 65
+            },
+            {
+                "time": 1500,
+                "risk": 30
+            },
+            {
+                "time": 1800,
+                "risk": 15
+            }
+        ],
+        "emotion_shift": false,
+        "head_pose": "LEFT",
+        "question_analysis": {
+            "question": "Tell me about yourself",
+            "risk": "LOW"
+        },
+        "hiring_recommendation": "REJECT",
+        "voice_stress": "HIGH",
+        "emotion": "sad",
+        "communication_score": 0,
+        "final_score": 35.0,
+        "feedback": [
+            "Improve communication skills and confidence",
+            "Show more confidence and positive expressions"
+        ],
+        "emotion_timeline": [
+            {
+                "time": 300,
+                "emotion": "sad"
+            },
+            {
+                "time": 600,
+                "emotion": "sad"
+            },
+            {
+                "time": 900,
+                "emotion": "sad"
+            },
+            {
+                "time": 1200,
+                "emotion": "sad"
+            },
+            {
+                "time": 1500,
+                "emotion": "sad"
+            },
+            {
+                "time": 1800,
+                "emotion": "happy"
+            }
+        ],
+        "transcript": " Hi, I'm Dharmika, so the time is 10-15 June 5th, 20-26. So today's condition of pantheries, there's no metro today and there are many shops over there, I put it over there, Ganga Hospital, PSG College, Isha and yeah, that's a word today. I'm recording this video to see an upcoming guess. After 10 years I will be watching this. I'm so sleepy before 1 hour itself I'm going to sleep, but I still motivated to get a job higher package. That's my only goal. I need to achieve it so I'm working hard. If you work hard, you can get a success. After competing that 3 problems, I'm going to sleep. Hope this will help me to crack my interviews. After studying 3 questions, I'm going to sleep. That's all I'm with today. Bye, I'm just going to update this video. Bye. Looks nice sitting.",
+        "interview_summary": "Dharmika recorded a self-reflection on June 5th, sharing observations on her current environment and a personal update. She articulated a strong motivation to secure a high-package job, intending this video as a future self-check-in after ten years. Despite significant fatigue, she committed to studying before rest, believing hard work is crucial for interview success and achieving her career aspirations.",
+        "ai_feedback": {
+            "confidence_score": 0,
+            "technical_depth": 0,
+            "grammar_score": 0,
+            "communication_score": 0,
+            "strengths": [
+                "Expressed a personal goal for career advancement and a higher package.",
+                "Stated a commitment to working hard to achieve goals."
+            ],
+            "weaknesses": [
+                "Severe lack of professionalism and interview etiquette.",
+                "Extremely poor communication skills, including lack of clarity, coherence, and conciseness.",
+                "Numerous grammatical errors, awkward phrasing, and disjointed sentence structure.",
+                "Inability to stay on topic or address any potential interview question.",
+                "Sharing irrelevant and unprofessional personal details (sleepiness, local conditions, plans to sleep).",
+                "No demonstration of job-relevant skills, experience, or a structured thought process.",
+                "The response is rambling and appears to be an unedited personal monologue rather than a professional answer."
+            ],
+            "recommendation": "This candidate requires immediate and extensive coaching on professional communication, interview etiquette, and understanding the core purpose of an interview. They need to learn how to structure answers, maintain professionalism, focus on relevance, and articulate thoughts clearly and concisely. Intensive practice in mock interviews is essential to develop appropriate responses and presentation."
+        },
+        "suspicious_indicators": [
+            "Sad emotion detected",
+            "Head turned away"
+        ],
+        "timestamp": "24-07-2026 14:22:56"
     }
 ]
