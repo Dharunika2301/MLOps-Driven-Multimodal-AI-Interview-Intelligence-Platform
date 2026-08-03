@@ -1,0 +1,392 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 207B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11
+#2 DONE 0.9s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 102B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/python:3.11@sha256:c7220863385ee39fb6d822da81f4469d0cd33ff893d92ce94105e5c3f4b95fe2
+#4 resolve docker.io/library/python:3.11@sha256:c7220863385ee39fb6d822da81f4469d0cd33ff893d92ce94105e5c3f4b95fe2 0.0s done
+#4 DONE 0.0s
+
+#5 [2/5] WORKDIR /app
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 3.48kB 0.0s done
+#6 DONE 0.1s
+
+#7 [3/5] COPY requirements.txt .
+#7 DONE 0.0s
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 1.755 Collecting absl-py==2.4.0 (from -r requirements.txt (line 1))
+#8 1.933   Downloading absl_py-2.4.0-py3-none-any.whl.metadata (3.3 kB)
+#8 1.974 Collecting aiohappyeyeballs==2.6.2 (from -r requirements.txt (line 2))
+#8 1.984   Downloading aiohappyeyeballs-2.6.2-py3-none-any.whl.metadata (5.9 kB)
+#8 2.591 Collecting aiohttp==3.14.1 (from -r requirements.txt (line 3))
+#8 2.602   Downloading aiohttp-3.14.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+#8 2.623 Collecting aiohttp-retry==2.9.1 (from -r requirements.txt (line 4))
+#8 2.631   Downloading aiohttp_retry-2.9.1-py3-none-any.whl.metadata (8.8 kB)
+#8 2.649 Collecting aiosignal==1.4.0 (from -r requirements.txt (line 5))
+#8 2.657   Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+#8 2.676 Collecting annotated-types==0.7.0 (from -r requirements.txt (line 6))
+#8 2.688   Downloading annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+#8 2.712 Collecting astunparse==1.6.3 (from -r requirements.txt (line 7))
+#8 2.720   Downloading astunparse-1.6.3-py2.py3-none-any.whl.metadata (4.4 kB)
+#8 2.751 Collecting attrs==26.1.0 (from -r requirements.txt (line 8))
+#8 2.759   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#8 2.778 Collecting audioread==3.1.0 (from -r requirements.txt (line 9))
+#8 2.787   Downloading audioread-3.1.0-py3-none-any.whl.metadata (9.0 kB)
+#8 2.821 Collecting beautifulsoup4==4.15.0 (from -r requirements.txt (line 10))
+#8 2.830   Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+#8 2.855 Collecting blinker==1.9.0 (from -r requirements.txt (line 11))
+#8 2.864   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#8 2.903 Collecting certifi==2026.5.20 (from -r requirements.txt (line 12))
+#8 2.913   Downloading certifi-2026.5.20-py3-none-any.whl.metadata (2.5 kB)
+#8 3.055 Collecting cffi==2.0.0 (from -r requirements.txt (line 13))
+#8 3.068   Downloading cffi-2.0.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.6 kB)
+#8 3.189 Collecting charset-normalizer==3.4.7 (from -r requirements.txt (line 14))
+#8 3.199   Downloading charset_normalizer-3.4.7-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+#8 3.209      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.9/40.9 kB 7.2 MB/s eta 0:00:00
+#8 3.239 Collecting click==8.4.1 (from -r requirements.txt (line 15))
+#8 3.249   Downloading click-8.4.1-py3-none-any.whl.metadata (2.6 kB)
+#8 3.270 Collecting colorama==0.4.6 (from -r requirements.txt (line 16))
+#8 3.278   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+#8 3.358 Collecting contourpy==1.3.3 (from -r requirements.txt (line 17))
+#8 3.366   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+#8 3.644 Collecting cryptography==48.0.1 (from -r requirements.txt (line 18))
+#8 3.652   Downloading cryptography-48.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.3 kB)
+#8 3.669 Collecting cycler==0.12.1 (from -r requirements.txt (line 19))
+#8 3.676   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+#8 3.699 Collecting decorator==5.3.1 (from -r requirements.txt (line 20))
+#8 3.709   Downloading decorator-5.3.1-py3-none-any.whl.metadata (3.9 kB)
+#8 3.744 Collecting deepface==0.0.100 (from -r requirements.txt (line 21))
+#8 3.754   Downloading deepface-0.0.100-py3-none-any.whl.metadata (33 kB)
+#8 3.777 Collecting dlib==20.0.1 (from -r requirements.txt (line 22))
+#8 3.788   Downloading dlib-20.0.1.tar.gz (3.3 MB)
+#8 4.013      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 15.0 MB/s eta 0:00:00
+#8 4.397   Installing build dependencies: started
+#8 9.525   Installing build dependencies: finished with status 'done'
+#8 9.526   Getting requirements to build wheel: started
+#8 9.790   Getting requirements to build wheel: finished with status 'done'
+#8 9.791   Preparing metadata (pyproject.toml): started
+#8 10.04   Preparing metadata (pyproject.toml): finished with status 'done'
+#8 10.08 Collecting filelock==3.29.3 (from -r requirements.txt (line 23))
+#8 10.09   Downloading filelock-3.29.3-py3-none-any.whl.metadata (2.0 kB)
+#8 10.10 Collecting fire==0.7.1 (from -r requirements.txt (line 24))
+#8 10.12   Downloading fire-0.7.1-py3-none-any.whl.metadata (5.8 kB)
+#8 10.15 Collecting Flask==3.1.3 (from -r requirements.txt (line 25))
+#8 10.16   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+#8 10.19 Collecting flask-cors==6.0.4 (from -r requirements.txt (line 26))
+#8 10.20   Downloading flask_cors-6.0.4-py3-none-any.whl.metadata (5.4 kB)
+#8 10.22 Collecting flatbuffers==25.12.19 (from -r requirements.txt (line 27))
+#8 10.23   Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+#8 10.41 Collecting fonttools==4.63.0 (from -r requirements.txt (line 28))
+#8 10.42   Downloading fonttools-4.63.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (118 kB)
+#8 10.43      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 118.7/118.7 kB 11.5 MB/s eta 0:00:00
+#8 10.52 Collecting frozenlist==1.8.0 (from -r requirements.txt (line 29))
+#8 10.53   Downloading frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+#8 10.56 Collecting fsspec==2026.4.0 (from -r requirements.txt (line 30))
+#8 10.57   Downloading fsspec-2026.4.0-py3-none-any.whl.metadata (10 kB)
+#8 10.59 Collecting gast==0.7.0 (from -r requirements.txt (line 31))
+#8 10.60   Downloading gast-0.7.0-py3-none-any.whl.metadata (1.5 kB)
+#8 10.68 Collecting gdown==6.1.0 (from -r requirements.txt (line 32))
+#8 10.69   Downloading gdown-6.1.0-py3-none-any.whl.metadata (8.3 kB)
+#8 10.71 Collecting google-ai-generativelanguage==0.6.15 (from -r requirements.txt (line 33))
+#8 10.73   Downloading google_ai_generativelanguage-0.6.15-py3-none-any.whl.metadata (5.7 kB)
+#8 10.79 Collecting google-api-core==2.31.0 (from -r requirements.txt (line 34))
+#8 10.80   Downloading google_api_core-2.31.0-py3-none-any.whl.metadata (3.2 kB)
+#8 10.89 Collecting google-api-python-client==2.197.0 (from -r requirements.txt (line 35))
+#8 10.90   Downloading google_api_python_client-2.197.0-py3-none-any.whl.metadata (7.0 kB)
+#8 10.97 Collecting google-auth==2.53.0 (from -r requirements.txt (line 36))
+#8 10.98   Downloading google_auth-2.53.0-py3-none-any.whl.metadata (5.5 kB)
+#8 11.00 Collecting google-auth-httplib2==0.4.0 (from -r requirements.txt (line 37))
+#8 11.01   Downloading google_auth_httplib2-0.4.0-py3-none-any.whl.metadata (3.0 kB)
+#8 11.04 Collecting google-generativeai==0.8.6 (from -r requirements.txt (line 38))
+#8 11.05   Downloading google_generativeai-0.8.6-py3-none-any.whl.metadata (3.9 kB)
+#8 11.08 Collecting google-pasta==0.2.0 (from -r requirements.txt (line 39))
+#8 11.09   Downloading google_pasta-0.2.0-py3-none-any.whl.metadata (814 bytes)
+#8 11.13 Collecting googleapis-common-protos==1.75.0 (from -r requirements.txt (line 40))
+#8 11.14   Downloading googleapis_common_protos-1.75.0-py3-none-any.whl.metadata (8.6 kB)
+#8 11.80 Collecting grpcio==1.81.0 (from -r requirements.txt (line 41))
+#8 11.81   Downloading grpcio-1.81.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.7 kB)
+#8 11.85 Collecting grpcio-status==1.71.2 (from -r requirements.txt (line 42))
+#8 11.86   Downloading grpcio_status-1.71.2-py3-none-any.whl.metadata (1.1 kB)
+#8 11.89 Collecting gunicorn==26.0.0 (from -r requirements.txt (line 43))
+#8 11.90   Downloading gunicorn-26.0.0-py3-none-any.whl.metadata (5.4 kB)
+#8 11.96 Collecting h5py==3.14.0 (from -r requirements.txt (line 44))
+#8 11.98   Downloading h5py-3.14.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.7 kB)
+#8 12.01 Collecting httplib2==0.31.2 (from -r requirements.txt (line 45))
+#8 12.02   Downloading httplib2-0.31.2-py3-none-any.whl.metadata (2.2 kB)
+#8 12.04 Collecting idna==3.18 (from -r requirements.txt (line 46))
+#8 12.05   Downloading idna-3.18-py3-none-any.whl.metadata (6.1 kB)
+#8 12.09 Collecting ImageIO==2.37.3 (from -r requirements.txt (line 47))
+#8 12.10   Downloading imageio-2.37.3-py3-none-any.whl.metadata (9.7 kB)
+#8 12.12 Collecting imageio-ffmpeg==0.6.0 (from -r requirements.txt (line 48))
+#8 12.13   Downloading imageio_ffmpeg-0.6.0-py3-none-manylinux2014_x86_64.whl.metadata (1.5 kB)
+#8 12.15 Collecting itsdangerous==2.2.0 (from -r requirements.txt (line 49))
+#8 12.16   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#8 12.18 Collecting Jinja2==3.1.6 (from -r requirements.txt (line 50))
+#8 12.19   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#8 12.22 Collecting joblib==1.5.3 (from -r requirements.txt (line 51))
+#8 12.23   Downloading joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)
+#8 12.26 Collecting keras==3.14.1 (from -r requirements.txt (line 52))
+#8 12.27   Downloading keras-3.14.1-py3-none-any.whl.metadata (6.3 kB)
+#8 12.35 Collecting kiwisolver==1.5.0 (from -r requirements.txt (line 53))
+#8 12.37   Downloading kiwisolver-1.5.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.1 kB)
+#8 12.39 Collecting lazy-loader==0.5 (from -r requirements.txt (line 54))
+#8 12.40   Downloading lazy_loader-0.5-py3-none-any.whl.metadata (5.9 kB)
+#8 12.43 Collecting libclang==18.1.1 (from -r requirements.txt (line 55))
+#8 12.44   Downloading libclang-18.1.1-py2.py3-none-manylinux2010_x86_64.whl.metadata (5.2 kB)
+#8 12.47 Collecting librosa==0.11.0 (from -r requirements.txt (line 56))
+#8 12.48   Downloading librosa-0.11.0-py3-none-any.whl.metadata (8.7 kB)
+#8 12.50 Collecting lightdsa==0.0.3 (from -r requirements.txt (line 57))
+#8 12.51   Downloading lightdsa-0.0.3-py3-none-any.whl.metadata (7.3 kB)
+#8 12.54 Collecting lightecc==0.0.7 (from -r requirements.txt (line 58))
+#8 12.55   Downloading lightecc-0.0.7-py3-none-any.whl.metadata (13 kB)
+#8 12.58 Collecting lightphe==0.0.25 (from -r requirements.txt (line 59))
+#8 12.59   Downloading lightphe-0.0.25-py3-none-any.whl.metadata (14 kB)
+#8 12.68 Collecting llvmlite==0.47.0 (from -r requirements.txt (line 60))
+#8 12.69   Downloading llvmlite-0.47.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.0 kB)
+#8 12.88 Collecting lz4==4.4.5 (from -r requirements.txt (line 61))
+#8 12.89   Downloading lz4-4.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#8 12.91 Collecting markdown-it-py==4.2.0 (from -r requirements.txt (line 62))
+#8 12.92   Downloading markdown_it_py-4.2.0-py3-none-any.whl.metadata (7.4 kB)
+#8 12.98 Collecting MarkupSafe==3.0.3 (from -r requirements.txt (line 63))
+#8 12.99   Downloading markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#8 13.15 Collecting matplotlib==3.10.9 (from -r requirements.txt (line 64))
+#8 13.16   Downloading matplotlib-3.10.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)
+#8 13.16      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.8/52.8 kB 10.2 MB/s eta 0:00:00
+#8 13.19 Collecting mdurl==0.1.2 (from -r requirements.txt (line 65))
+#8 13.20   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#8 13.24 Collecting mediapipe==0.10.35 (from -r requirements.txt (line 66))
+#8 13.25   Downloading mediapipe-0.10.35-py3-none-manylinux_2_28_x86_64.whl.metadata (9.8 kB)
+#8 13.29 Collecting ml_dtypes==0.5.4 (from -r requirements.txt (line 67))
+#8 13.30   Downloading ml_dtypes-0.5.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.9 kB)
+#8 13.33 Collecting more-itertools==11.1.0 (from -r requirements.txt (line 68))
+#8 13.34   Downloading more_itertools-11.1.0-py3-none-any.whl.metadata (41 kB)
+#8 13.34      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.4/41.4 kB 9.7 MB/s eta 0:00:00
+#8 13.37 Collecting moviepy==2.2.1 (from -r requirements.txt (line 69))
+#8 13.38   Downloading moviepy-2.2.1-py3-none-any.whl.metadata (6.9 kB)
+#8 13.42 Collecting mpmath==1.3.0 (from -r requirements.txt (line 70))
+#8 13.42   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#8 13.52 Collecting msgpack==1.1.2 (from -r requirements.txt (line 71))
+#8 13.53   Downloading msgpack-1.1.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.1 kB)
+#8 13.55 Collecting mtcnn==1.0.0 (from -r requirements.txt (line 72))
+#8 13.56   Downloading mtcnn-1.0.0-py3-none-any.whl.metadata (5.8 kB)
+#8 13.85 Collecting multidict==6.7.1 (from -r requirements.txt (line 73))
+#8 13.86   Downloading multidict-6.7.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.3 kB)
+#8 13.88 Collecting namex==0.1.0 (from -r requirements.txt (line 74))
+#8 13.89   Downloading namex-0.1.0-py3-none-any.whl.metadata (322 bytes)
+#8 13.96 Collecting narwhals==2.22.1 (from -r requirements.txt (line 75))
+#8 13.97   Downloading narwhals-2.22.1-py3-none-any.whl.metadata (15 kB)
+#8 14.12 Collecting networkx==3.6.1 (from -r requirements.txt (line 76))
+#8 14.12   Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+#8 14.24 Collecting numba==0.65.1 (from -r requirements.txt (line 77))
+#8 14.25   Downloading numba-0.65.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.9 kB)
+#8 14.49 Collecting numpy==2.4.6 (from -r requirements.txt (line 78))
+#8 14.49   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#8 14.53 Collecting openai-whisper==20250625 (from -r requirements.txt (line 79))
+#8 14.54   Downloading openai_whisper-20250625.tar.gz (803 kB)
+#8 14.61      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 803.2/803.2 kB 12.9 MB/s eta 0:00:00
+#8 14.64   Installing build dependencies: started
+#8 15.86   Installing build dependencies: finished with status 'done'
+#8 15.86   Getting requirements to build wheel: started
+#8 16.03   Getting requirements to build wheel: finished with status 'done'
+#8 16.03   Preparing metadata (pyproject.toml): started
+#8 16.19   Preparing metadata (pyproject.toml): finished with status 'done'
+#8 16.26 Collecting opencv-contrib-python==4.13.0.92 (from -r requirements.txt (line 80))
+#8 16.27   Downloading opencv_contrib_python-4.13.0.92-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (19 kB)
+#8 16.35 Collecting opencv-python==4.13.0.92 (from -r requirements.txt (line 81))
+#8 16.36   Downloading opencv_python-4.13.0.92-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (19 kB)
+#8 16.38 Collecting opt_einsum==3.4.0 (from -r requirements.txt (line 82))
+#8 16.39   Downloading opt_einsum-3.4.0-py3-none-any.whl.metadata (6.3 kB)
+#8 16.49 Collecting optree==0.19.1 (from -r requirements.txt (line 83))
+#8 16.50   Downloading optree-0.19.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (32 kB)
+#8 16.52 Requirement already satisfied: packaging==26.2 in /usr/local/lib/python3.11/site-packages (from -r requirements.txt (line 84)) (26.2)
+#8 16.66 Collecting pandas==3.0.3 (from -r requirements.txt (line 85))
+#8 16.67   Downloading pandas-3.0.3-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+#8 16.68      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.5/79.5 kB 9.5 MB/s eta 0:00:00
+#8 17.04 Collecting pillow==11.3.0 (from -r requirements.txt (line 86))
+#8 17.05   Downloading pillow-11.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.0 kB)
+#8 17.08 Collecting platformdirs==4.10.0 (from -r requirements.txt (line 87))
+#8 17.09   Downloading platformdirs-4.10.0-py3-none-any.whl.metadata (5.5 kB)
+#8 17.13 Collecting pooch==1.9.0 (from -r requirements.txt (line 88))
+#8 17.14   Downloading pooch-1.9.0-py3-none-any.whl.metadata (10 kB)
+#8 17.16 Collecting proglog==0.1.12 (from -r requirements.txt (line 89))
+#8 17.17   Downloading proglog-0.1.12-py3-none-any.whl.metadata (794 bytes)
+#8 17.25 Collecting propcache==0.5.2 (from -r requirements.txt (line 90))
+#8 17.26   Downloading propcache-0.5.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+#8 17.29 Collecting proto-plus==1.28.0 (from -r requirements.txt (line 91))
+#8 17.30   Downloading proto_plus-1.28.0-py3-none-any.whl.metadata (2.2 kB)
+#8 17.52 Collecting protobuf==5.29.6 (from -r requirements.txt (line 92))
+#8 17.53   Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl.metadata (592 bytes)
+#8 17.56 Collecting pyasn1==0.6.3 (from -r requirements.txt (line 93))
+#8 17.57   Downloading pyasn1-0.6.3-py3-none-any.whl.metadata (8.4 kB)
+#8 17.62 Collecting pyasn1_modules==0.4.2 (from -r requirements.txt (line 94))
+#8 17.63   Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+#8 17.65 Collecting pycparser==3.0 (from -r requirements.txt (line 95))
+#8 17.67   Downloading pycparser-3.0-py3-none-any.whl.metadata (8.2 kB)
+#8 17.84 Collecting pydantic==2.13.4 (from -r requirements.txt (line 96))
+#8 17.84   Downloading pydantic-2.13.4-py3-none-any.whl.metadata (109 kB)
+#8 17.85      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 109.4/109.4 kB 19.2 MB/s eta 0:00:00
+#8 18.76 Collecting pydantic_core==2.46.4 (from -r requirements.txt (line 97))
+#8 18.77   Downloading pydantic_core-2.46.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.6 kB)
+#8 18.80 Collecting Pygments==2.20.0 (from -r requirements.txt (line 98))
+#8 18.81   Downloading pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+#8 18.83 Collecting PyJWT==2.13.0 (from -r requirements.txt (line 99))
+#8 18.84   Downloading pyjwt-2.13.0-py3-none-any.whl.metadata (3.4 kB)
+#8 18.87 Collecting pyparsing==3.3.2 (from -r requirements.txt (line 100))
+#8 18.88   Downloading pyparsing-3.3.2-py3-none-any.whl.metadata (5.8 kB)
+#8 18.90 Collecting PyPDF2==3.0.1 (from -r requirements.txt (line 101))
+#8 18.91   Downloading pypdf2-3.0.1-py3-none-any.whl.metadata (6.8 kB)
+#8 18.93 Collecting PySocks==1.7.1 (from -r requirements.txt (line 102))
+#8 18.94   Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+#8 18.95 Collecting python-dateutil==2.9.0.post0 (from -r requirements.txt (line 103))
+#8 18.96   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#8 18.98 Collecting python-dotenv==1.2.2 (from -r requirements.txt (line 104))
+#8 18.99   Downloading python_dotenv-1.2.2-py3-none-any.whl.metadata (27 kB)
+#8 19.32 Collecting regex==2026.5.9 (from -r requirements.txt (line 105))
+#8 19.33   Downloading regex-2026.5.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+#8 19.33      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.4/40.4 kB 26.1 MB/s eta 0:00:00
+#8 19.44 Collecting reportlab==4.5.1 (from -r requirements.txt (line 106))
+#8 19.45   Downloading reportlab-4.5.1-py3-none-any.whl.metadata (1.7 kB)
+#8 19.49 Collecting requests==2.34.2 (from -r requirements.txt (line 107))
+#8 19.50   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#8 19.52 Collecting retina-face==0.0.18 (from -r requirements.txt (line 108))
+#8 19.53   Downloading retina_face-0.0.18-py3-none-any.whl.metadata (8.7 kB)
+#8 19.60 Collecting rich==15.0.0 (from -r requirements.txt (line 109))
+#8 19.61   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+#8 19.72 Collecting scikit-learn==1.9.0 (from -r requirements.txt (line 110))
+#8 19.73   Downloading scikit_learn-1.9.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (11 kB)
+#8 19.89 Collecting scipy==1.17.1 (from -r requirements.txt (line 111))
+#8 19.90   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+#8 19.90      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.1/62.1 kB 13.6 MB/s eta 0:00:00
+#8 20.27 Collecting setuptools==81.0.0 (from -r requirements.txt (line 112))
+#8 20.28   Downloading setuptools-81.0.0-py3-none-any.whl.metadata (6.6 kB)
+#8 20.30 Collecting six==1.17.0 (from -r requirements.txt (line 113))
+#8 20.31   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#8 20.34 Collecting sounddevice==0.5.5 (from -r requirements.txt (line 114))
+#8 20.35   Downloading sounddevice-0.5.5-py3-none-any.whl.metadata (1.4 kB)
+#8 20.39 Collecting soundfile==0.14.0 (from -r requirements.txt (line 115))
+#8 20.40   Downloading soundfile-0.14.0-py2.py3-none-manylinux_2_28_x86_64.whl.metadata (18 kB)
+#8 20.43 Collecting soupsieve==2.8.4 (from -r requirements.txt (line 116))
+#8 20.44   Downloading soupsieve-2.8.4-py3-none-any.whl.metadata (4.6 kB)
+#8 20.52 Collecting soxr==1.1.0 (from -r requirements.txt (line 117))
+#8 20.53   Downloading soxr-1.1.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.8 kB)
+#8 20.55 Collecting standard-aifc==3.13.0 (from -r requirements.txt (line 118))
+#8 20.56   Downloading standard_aifc-3.13.0-py3-none-any.whl.metadata (969 bytes)
+#8 20.59 Collecting standard-chunk==3.13.0 (from -r requirements.txt (line 119))
+#8 20.60   Downloading standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)
+#8 20.62 Collecting standard-sunau==3.13.0 (from -r requirements.txt (line 120))
+#8 20.63   Downloading standard_sunau-3.13.0-py3-none-any.whl.metadata (914 bytes)
+#8 20.67 Collecting sympy==1.14.0 (from -r requirements.txt (line 121))
+#8 20.68   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#8 20.79 Collecting tensorflow==2.19.1 (from -r requirements.txt (line 122))
+#8 20.80   Downloading tensorflow-2.19.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#8 20.84 Collecting termcolor==3.3.0 (from -r requirements.txt (line 123))
+#8 20.85   Downloading termcolor-3.3.0-py3-none-any.whl.metadata (6.5 kB)
+#8 20.89 Collecting tf_keras==2.19.0 (from -r requirements.txt (line 124))
+#8 20.90   Downloading tf_keras-2.19.0-py3-none-any.whl.metadata (1.8 kB)
+#8 20.92 Collecting threadpoolctl==3.6.0 (from -r requirements.txt (line 125))
+#8 20.93   Downloading threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+#8 20.98 Collecting tiktoken==0.13.0 (from -r requirements.txt (line 126))
+#8 20.99   Downloading tiktoken-0.13.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (6.7 kB)
+#8 21.05 Collecting torch==2.12.0 (from -r requirements.txt (line 127))
+#8 21.06   Downloading torch-2.12.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (31 kB)
+#8 21.12 Collecting tqdm==4.68.2 (from -r requirements.txt (line 128))
+#8 21.12   Downloading tqdm-4.68.2-py3-none-any.whl.metadata (58 kB)
+#8 21.13      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.7/58.7 kB 19.4 MB/s eta 0:00:00
+#8 21.21 Collecting twilio==9.10.9 (from -r requirements.txt (line 129))
+#8 21.22   Downloading twilio-9.10.9-py2.py3-none-any.whl.metadata (13 kB)
+#8 21.24 Collecting typing-inspection==0.4.2 (from -r requirements.txt (line 130))
+#8 21.25   Downloading typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+#8 21.28 Collecting typing_extensions==4.15.0 (from -r requirements.txt (line 131))
+#8 21.29   Downloading typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+#8 21.32 Collecting tzdata==2026.2 (from -r requirements.txt (line 132))
+#8 21.32   Downloading tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+#8 21.34 Collecting uritemplate==4.2.0 (from -r requirements.txt (line 133))
+#8 21.35   Downloading uritemplate-4.2.0-py3-none-any.whl.metadata (2.6 kB)
+#8 21.40 Collecting urllib3==2.7.0 (from -r requirements.txt (line 134))
+#8 21.40   Downloading urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+#8 21.45 Collecting Werkzeug==3.1.8 (from -r requirements.txt (line 135))
+#8 21.45   Downloading werkzeug-3.1.8-py3-none-any.whl.metadata (4.0 kB)
+#8 21.49 Collecting wheel==0.47.0 (from -r requirements.txt (line 136))
+#8 21.50   Downloading wheel-0.47.0-py3-none-any.whl.metadata (2.3 kB)
+#8 21.82 Collecting wrapt==2.2.1 (from -r requirements.txt (line 137))
+#8 21.83   Downloading wrapt-2.2.1-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.4 kB)
+#8 22.16 Collecting yarl==1.24.2 (from -r requirements.txt (line 138))
+#8 22.17   Downloading yarl-1.24.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (94 kB)
+#8 22.18      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 94.2/94.2 kB 13.2 MB/s eta 0:00:00
+#8 23.56 Collecting triton>=2 (from openai-whisper==20250625->-r requirements.txt (line 79))
+#8 23.58   Downloading triton-3.7.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (1.7 kB)
+#8 24.58 Collecting tensorboard~=2.19.0 (from tensorflow==2.19.1->-r requirements.txt (line 122))
+#8 24.59   Downloading tensorboard-2.19.0-py3-none-any.whl.metadata (1.8 kB)
+#8 24.61 INFO: pip is looking at multiple versions of tensorflow to determine which version is compatible with other requirements. This could take a while.
+#8 25.17 ERROR: Cannot install -r requirements.txt (line 108), -r requirements.txt (line 110), -r requirements.txt (line 111), -r requirements.txt (line 115), -r requirements.txt (line 117), -r requirements.txt (line 122), -r requirements.txt (line 17), -r requirements.txt (line 21), -r requirements.txt (line 44), -r requirements.txt (line 47), -r requirements.txt (line 52), -r requirements.txt (line 56), -r requirements.txt (line 64), -r requirements.txt (line 66), -r requirements.txt (line 67), -r requirements.txt (line 69), -r requirements.txt (line 77), -r requirements.txt (line 79), -r requirements.txt (line 80), -r requirements.txt (line 81), -r requirements.txt (line 85) and numpy==2.4.6 because these package versions have conflicting dependencies.
+#8 25.17 
+#8 25.17 The conflict is caused by:
+#8 25.17     The user requested numpy==2.4.6
+#8 25.17     contourpy 1.3.3 depends on numpy>=1.25
+#8 25.17     deepface 0.0.100 depends on numpy>=1.14.0
+#8 25.17     h5py 3.14.0 depends on numpy>=1.19.3
+#8 25.17     imageio 2.37.3 depends on numpy
+#8 25.17     keras 3.14.1 depends on numpy
+#8 25.17     librosa 0.11.0 depends on numpy>=1.22.3
+#8 25.17     matplotlib 3.10.9 depends on numpy>=1.23
+#8 25.17     mediapipe 0.10.35 depends on numpy
+#8 25.17     ml-dtypes 0.5.4 depends on numpy>=1.21
+#8 25.17     ml-dtypes 0.5.4 depends on numpy>=1.21.2; python_version >= "3.10"
+#8 25.17     ml-dtypes 0.5.4 depends on numpy>=1.23.3; python_version >= "3.11"
+#8 25.17     moviepy 2.2.1 depends on numpy>=1.25.0
+#8 25.17     numba 0.65.1 depends on numpy>=1.22
+#8 25.17     numba 0.65.1 depends on numpy<2.5 and >=1.22
+#8 25.17     openai-whisper 20250625 depends on numpy
+#8 25.17     opencv-contrib-python 4.13.0.92 depends on numpy>=2; python_version >= "3.9"
+#8 25.17     opencv-python 4.13.0.92 depends on numpy>=2; python_version >= "3.9"
+#8 25.17     pandas 3.0.3 depends on numpy>=1.26.0; python_version < "3.14"
+#8 25.17     retina-face 0.0.18 depends on numpy>=1.14.0
+#8 25.17     scikit-learn 1.9.0 depends on numpy>=1.24.1
+#8 25.17     scipy 1.17.1 depends on numpy<2.7 and >=1.26.4
+#8 25.17     soundfile 0.14.0 depends on numpy
+#8 25.17     soxr 1.1.0 depends on numpy
+#8 25.17     tensorflow 2.19.1 depends on numpy<2.2.0 and >=1.26.0
+#8 25.17 
+#8 25.17 To fix this you could try to:
+#8 25.17 1. loosen the range of package versions you've specified
+#8 25.17 2. remove package versions to allow pip attempt to solve the dependency conflict
+#8 25.17 
+#8 25.17 ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
+#8 25.37 
+#8 25.37 [notice] A new release of pip is available: 24.0 -> 26.1.2
+#8 25.37 [notice] To update, run: pip install --upgrade pip
+#8 ERROR: process "/bin/sh -c pip install --no-cache-dir -r requirements.txt" did not complete successfully: exit code: 1
+------
+ > [4/5] RUN pip install --no-cache-dir -r requirements.txt:
+25.17     tensorflow 2.19.1 depends on numpy<2.2.0 and >=1.26.0
+25.17 
+25.17 To fix this you could try to:
+25.17 1. loosen the range of package versions you've specified
+25.17 2. remove package versions to allow pip attempt to solve the dependency conflict
+25.17 
+25.17 ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
+25.37 
+25.37 [notice] A new release of pip is available: 24.0 -> 26.1.2
+25.37 [notice] To update, run: pip install --upgrade pip
+------
+Dockerfile:7
+--------------------
+   5 |     COPY requirements.txt .
+   6 |     
+   7 | >>> RUN pip install --no-cache-dir -r requirements.txt
+   8 |     
+   9 |     COPY . .
+--------------------
+ERROR: failed to solve: process "/bin/sh -c pip install --no-cache-dir -r requirements.txt" did not complete successfully: exit code: 1

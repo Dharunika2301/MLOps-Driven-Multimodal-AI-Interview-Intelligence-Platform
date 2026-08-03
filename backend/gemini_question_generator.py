@@ -12,7 +12,10 @@ if API_KEY is None:
     raise ValueError("GEMINI_API_KEY not found in .env")
 
 genai.configure(api_key=API_KEY)
-print("API KEY =", API_KEY[:10])
+if API_KEY:
+    print("✅ Gemini API Loaded Successfully")
+else:
+    print("❌ Gemini API Key Not Found")
 
 model = genai.GenerativeModel(
     "gemini-2.5-flash"

@@ -2,7 +2,7 @@ from flask import Flask, request, jsonify, send_file
 from flask_cors import CORS
 from emotion_detection import get_emotion
 from blink_detection import get_blink_count
-from speech_to_text import get_communication_score
+from services.speech_service import get_communication_score
 from eye_contact import get_eye_contact_score
 from datetime import datetime
 from pdf_generator import generate_pdf
@@ -19,7 +19,7 @@ from emotion_timeline import get_emotion_timeline
 from truthfulness_timeline import get_truthfulness_timeline
 from candidate_ranking import get_candidate_ranking
 from sms_sender import send_interview_result
-from resume_parser import extract_resume_text
+from services.resume_service import extract_resume_text
 from question_generator import generate_questions
 from gemini_question_generator import generate_ai_questions
 from twilio_interview import start_interview
